@@ -3,7 +3,6 @@
   "short_name": "Grumbeere",
   "description": "Kartenspiele in der Gaststube. Zuerst Canasta.",
   "lang": "de",
-  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
