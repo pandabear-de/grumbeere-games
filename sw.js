@@ -1,6 +1,6 @@
 // Erzeugt von scripts/sw-erzeugen.mjs – nicht von Hand ändern.
-const CACHE = 'grumbeere-7d14602b0ef2';
-const DATEIEN = ["./","./apple-touch-icon.png","./assets/benchmark-DnsljBGd.js","./assets/erzeuger-arbeiter-eQMuNnTI.js","./assets/geber-arbeiter-UTPHXUxE.js","./assets/index-CF1t-5-z.css","./assets/index-CdDQORhp.js","./assets/ki-arbeiter-BAgRIrYF.js","./assets/ki-arbeiter-CGa0fsFB.js","./assets/ki-arbeiter-CuiS_6AB.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
+const CACHE = 'grumbeere-acc965c5cc47';
+const DATEIEN = ["./","./apple-touch-icon.png","./assets/benchmark-DX21B573.js","./assets/erzeuger-arbeiter-5VJnnArg.js","./assets/geber-arbeiter-UTPHXUxE.js","./assets/index-D-wpny47.css","./assets/index-DyhQ-_k1.js","./assets/ki-arbeiter-BAgRIrYF.js","./assets/ki-arbeiter-CGa0fsFB.js","./assets/ki-arbeiter-CuiS_6AB.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(DATEIEN)).then(() => self.skipWaiting()));
