@@ -1,6 +1,6 @@
 // Erzeugt von scripts/sw-erzeugen.mjs – nicht von Hand ändern.
-const CACHE = 'grumbeere-91ffc0cef02e';
-const DATEIEN = ["./","./apple-touch-icon.png","./assets/benchmark-CdmmIp5X.js","./assets/erzeuger-arbeiter-BnQYkzln.js","./assets/geber-arbeiter-UTPHXUxE.js","./assets/index-DWkv5_hh.js","./assets/index-MwLdjbdY.css","./assets/ki-arbeiter-BAgRIrYF.js","./assets/ki-arbeiter-BIu8-FQl.js","./assets/ki-arbeiter-CGa0fsFB.js","./assets/ki-arbeiter-Cp_KznUj.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
+const CACHE = 'grumbeere-a573856e3cf5';
+const DATEIEN = ["./","./apple-touch-icon.png","./assets/benchmark-DxTIb7tW.js","./assets/erzeuger-arbeiter-wnq0Pyw9.js","./assets/geber-arbeiter-UTPHXUxE.js","./assets/index-CiUah3Yo.js","./assets/index-MwLdjbdY.css","./assets/ki-arbeiter-BAgRIrYF.js","./assets/ki-arbeiter-BIu8-FQl.js","./assets/ki-arbeiter-CGa0fsFB.js","./assets/ki-arbeiter-DCN1VqjN.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(DATEIEN)).then(() => self.skipWaiting()));
